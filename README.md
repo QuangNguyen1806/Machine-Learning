@@ -1,6 +1,10 @@
-**Dataset:** Student Exam Performance (20 features, 6607 examples) [[link]](<https://www.kaggle.com/datasets/grandmaster07/student-exam-performance-dataset-analysis>)
+## Dataset:
+Student Exam Performance (20 features, 6607 examples) [[link]](<https://www.kaggle.com/datasets/grandmaster07/student-exam-performance-dataset-analysis>)  
+- Approximately 3% of rows have missing data  
+- Data is heavily biased towards low scores  
 
-**Prediction task:** Classify students based on 12 grade brackets, as shown below
+## Prediction task:
+Classify students based on 12 grade brackets, as shown below
 | Numeric score | Letter grade |
 | ------------- | ------------ |
 | 97 or more    | A+           |
@@ -16,8 +20,8 @@
 | 63-66         | D            |
 | 62 or less    | F            |
 
-**Models and transformations:**
-- Logistic regression
+## Models and transformations:
+- Logistic regression (learn rate 0.2, 1000 iterations)
   - No transformation
   - …
 - Support vector machine
